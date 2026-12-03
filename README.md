@@ -1,6 +1,6 @@
-# SGRC-Net
+# OBOE-Net
 
-SGRC-Net segments the visible lumen of the internal carotid artery on CTA using a slice-based localizer and state-guided residual calibration.
+OBOE-Net segments the visible lumen of the internal carotid artery on CTA using a slice-based localizer and state-guided residual calibration.
 
 ### 1. Install and verify
 
